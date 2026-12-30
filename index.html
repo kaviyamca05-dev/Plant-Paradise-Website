@@ -1,134 +1,618 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="PLANT PARADISE — bring home a little bit of nature. Shop beautiful indoor and outdoor plants." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="PLANT PARADISE - Shop beautiful indoor and outdoor plants.">
+
   <title>PLANT PARADISE | Bring Nature Home</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+
+  <link rel="stylesheet" href="./style.css">
 </head>
+
 <body>
+
+  <!-- HEADER -->
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Greenify home">PLANT PARADISE<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+    <a class="brand" href="#home">
+      PLANT PARADISE<span>.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
     <nav class="nav" id="mainNav">
-      <a href="#home">Home</a><a href="#plants">Plants</a><a href="#about">About</a>
-      <a href="#care">Plant Care</a><a href="#contact">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#plants">Plants</a>
+      <a href="#about">About</a>
+      <a href="#care">Plant Care</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <button class="cart-button" id="openCart">🛒 Cart (<span id="cartCount">0</span>)</button>
+
+    <button class="cart-button" id="openCart">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </button>
+
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
     <section class="hero" id="home">
+
       <div class="hero-copy">
-        <p class="eyebrow">✿ &nbsp; WELCOME TO PLANT PARADISE</p>
-        <h1>Bring home a little<br>bit of <em>nature.</em></h1>
-        <p class="hero-description">Make your space beautiful with our collection of fresh and healthy plants. Add a touch of green and happiness to your everyday life.</p>
-        <a class="primary-button" href="#plants">Explore Plants <span>→</span></a>
+
+        <p class="eyebrow">
+          ✿ WELCOME TO PLANT PARADISE
+        </p>
+
+        <h1>
+          Bring home a little<br>
+          bit of <em>nature.</em>
+        </h1>
+
+        <p class="hero-description">
+          Make your space beautiful with our collection
+          of fresh and healthy plants. Add a touch of
+          green and happiness to your everyday life.
+        </p>
+
+        <a class="primary-button" href="#plants">
+          Explore Plants <span>→</span>
+        </a>
+
       </div>
+
       <div class="hero-visual">
-        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1100&q=85" alt="Healthy green plant in a pot">
+
+        <img
+          src="./monstera.webp"
+          alt="Beautiful Monstera plant"
+        >
+
       </div>
+
     </section>
 
+    <!-- BENEFITS -->
     <section class="benefits" aria-label="Our benefits">
-      <article><span class="benefit-icon">🌱</span><h3>Healthy Plants</h3><p>Fresh and carefully selected plants.</p></article>
-      <article><span class="benefit-icon">🚚</span><h3>Safe Delivery</h3><p>Carefully packed for safe delivery.</p></article>
-      <article><span class="benefit-icon">🌿</span><h3>Plant Care Support</h3><p>Simple tips to keep plants growing.</p></article>
+
+      <article>
+        <span class="benefit-icon">🌱</span>
+        <h3>Healthy Plants</h3>
+        <p>Fresh and carefully selected plants.</p>
+      </article>
+
+      <article>
+        <span class="benefit-icon">🚚</span>
+        <h3>Safe Delivery</h3>
+        <p>Carefully packed for safe delivery.</p>
+      </article>
+
+      <article>
+        <span class="benefit-icon">🌿</span>
+        <h3>Plant Care Support</h3>
+        <p>Simple tips to keep plants growing.</p>
+      </article>
+
     </section>
 
+    <!-- PLANT COLLECTION -->
     <section class="plants-section section-wrap" id="plants">
+
       <div class="section-heading">
+
         <p class="eyebrow">OUR GREEN COLLECTION</p>
-        <h2>Find Your Green.</h2>
-        <p>Discover plants that make your home feel alive.</p>
+
+        <h2>Discover Your Perfect Green.</h2>
+
+        <p>
+          Explore beautiful plants and bring nature
+          closer to your home.
+        </p>
+
       </div>
+
+      <!-- FILTER BUTTONS -->
       <div class="filters" role="group" aria-label="Filter plants">
-        <button class="filter active" data-filter="all">All Plants</button>
-        <button class="filter" data-filter="indoor">Indoor</button>
-        <button class="filter" data-filter="outdoor">Outdoor</button>
-        <button class="filter" data-filter="succulent">Succulents</button>
+
+        <button class="filter active" data-filter="all">
+          All Plants
+        </button>
+
+        <button class="filter" data-filter="indoor">
+          Indoor
+        </button>
+
+        <button class="filter" data-filter="outdoor">
+          Outdoor
+        </button>
+
+        <button class="filter" data-filter="succulent">
+          Succulents
+        </button>
+
       </div>
+
+      <!-- PRODUCT GRID -->
       <div class="product-grid" id="productGrid">
+
+        <!-- 1. MONSTERA -->
         <article class="product-card" data-category="indoor">
-     <img src="./monstera.webp" alt="Monstera plant">
-          <div class="product-info"><p class="tag">INDOOR · POPULAR</p><h3>Monstera</h3><p class="product-desc">A beautiful leafy plant for modern spaces.</p><div class="product-bottom"><strong>₹899</strong><button class="add-button" data-name="Monstera" data-price="899" aria-label="Add Monstera to cart">+</button></div></div>
+
+          <img src="./monstera.webp" alt="Monstera plant">
+
+          <div class="product-info">
+
+            <p class="tag">INDOOR · POPULAR</p>
+
+            <h3>Monstera</h3>
+
+            <p class="product-desc">
+              A beautiful leafy plant for modern spaces.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>₹899</strong>
+
+              <button class="add-button"
+                data-name="Monstera"
+                data-price="899"
+                aria-label="Add Monstera to cart">
+                +
+              </button>
+
+            </div>
+
+          </div>
         </article>
+
+        <!-- 2. SNAKE PLANT -->
         <article class="product-card" data-category="indoor">
-        <img src="./snake-plant.webp" alt="Snake plant">
-          <div class="product-info"><p class="tag">INDOOR · EASY CARE</p><h3>Snake Plant</h3><p class="product-desc">A low-maintenance plant with beautiful leaves.</p><div class="product-bottom"><strong>₹599</strong><button class="add-button" data-name="Snake Plant" data-price="599" aria-label="Add Snake Plant to cart">+</button></div></div>
+
+          <img src="./snake-plant.webp" alt="Snake plant">
+
+          <div class="product-info">
+
+            <p class="tag">INDOOR · EASY CARE</p>
+
+            <h3>Snake Plant</h3>
+
+            <p class="product-desc">
+              A low-maintenance plant with beautiful leaves.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>₹599</strong>
+
+              <button class="add-button"
+                data-name="Snake Plant"
+                data-price="599"
+                aria-label="Add Snake Plant to cart">
+                +
+              </button>
+
+            </div>
+
+          </div>
         </article>
+
+        <!-- 3. ARECA PALM -->
         <article class="product-card" data-category="outdoor">
-       <img src="./areca-palm.webp" alt="Areca palm">
-          <div class="product-info"><p class="tag">OUTDOOR · GREEN</p><h3>Areca Palm</h3><p class="product-desc">Add a tropical touch to your garden.</p><div class="product-bottom"><strong>₹1,199</strong><button class="add-button" data-name="Areca Palm" data-price="1199" aria-label="Add Areca Palm to cart">+</button></div></div>
+
+          <img src="./areca-palm.webp" alt="Areca palm">
+
+          <div class="product-info">
+
+            <p class="tag">OUTDOOR · GREEN</p>
+
+            <h3>Areca Palm</h3>
+
+            <p class="product-desc">
+              Add a tropical touch to your garden.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>₹1,199</strong>
+
+              <button class="add-button"
+                data-name="Areca Palm"
+                data-price="1199"
+                aria-label="Add Areca Palm to cart">
+                +
+              </button>
+
+            </div>
+
+          </div>
         </article>
+
+        <!-- 4. SUCCULENT -->
         <article class="product-card" data-category="succulent">
-       <img src="./succulent.webp" alt="Succulent plant">
-          <div class="product-info"><p class="tag">SUCCULENT · COMPACT</p><h3>Succulent</h3><p class="product-desc">A small and charming plant for your desk.</p><div class="product-bottom"><strong>₹299</strong><button class="add-button" data-name="Succulent" data-price="299" aria-label="Add Succulent to cart">+</button></div></div>
+
+          <img src="./succulent.webp" alt="Succulent plant">
+
+          <div class="product-info">
+
+            <p class="tag">SUCCULENT · COMPACT</p>
+
+            <h3>Succulent</h3>
+
+            <p class="product-desc">
+              A small and charming plant for your desk.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>₹299</strong>
+
+              <button class="add-button"
+                data-name="Succulent"
+                data-price="299"
+                aria-label="Add Succulent to cart">
+                +
+              </button>
+
+            </div>
+
+          </div>
         </article>
+
+        <!-- 5. PEACE LILY -->
         <article class="product-card" data-category="indoor">
-        <img src="./peace-lily.webp" alt="Peace lily">
-          <div class="product-info"><p class="tag">INDOOR · AIR PURIFYING</p><h3>Peace Lily</h3><p class="product-desc">Elegant white blooms and rich green leaves.</p><div class="product-bottom"><strong>₹749</strong><button class="add-button" data-name="Peace Lily" data-price="749" aria-label="Add Peace Lily to cart">+</button></div></div>
+
+          <img src="./peace-lily.webp" alt="Peace lily">
+
+          <div class="product-info">
+
+            <p class="tag">INDOOR · AIR PURIFYING</p>
+
+            <h3>Peace Lily</h3>
+
+            <p class="product-desc">
+              Elegant white blooms and rich green leaves.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>₹749</strong>
+
+              <button class="add-button"
+                data-name="Peace Lily"
+                data-price="749"
+                aria-label="Add Peace Lily to cart">
+                +
+              </button>
+
+            </div>
+
+          </div>
         </article>
+
+        <!-- 6. RUBBER PLANT -->
         <article class="product-card" data-category="indoor">
-         <img src="./rubber-plant.webp" alt="Rubber plant">
-          <div class="product-info"><p class="tag">INDOOR · STATEMENT</p><h3>Rubber Plant</h3><p class="product-desc">Glossy leaves that bring a bold look indoors.</p><div class="product-bottom"><strong>₹899</strong><button class="add-button" data-name="Rubber Plant" data-price="899" aria-label="Add Rubber Plant to cart">+</button></div></div>
+
+          <img src="./rubber-plant.webp" alt="Rubber plant">
+
+          <div class="product-info">
+
+            <p class="tag">INDOOR · STATEMENT</p>
+
+            <h3>Rubber Plant</h3>
+
+            <p class="product-desc">
+              Glossy leaves that bring a bold look indoors.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>₹899</strong>
+
+              <button class="add-button"
+                data-name="Rubber Plant"
+                data-price="899"
+                aria-label="Add Rubber Plant to cart">
+                +
+              </button>
+
+            </div>
+
+          </div>
         </article>
+
+        <!-- 7. GARDEN GREEN -->
         <article class="product-card" data-category="outdoor">
-          <img src="./garden-green.webp" alt="Garden green">
-          <div class="product-info"><p class="tag">OUTDOOR · FRESH</p><h3>Garden Green</h3><p class="product-desc">A refreshing green addition to your garden.</p><div class="product-bottom"><strong>₹499</strong><button class="add-button" data-name="Garden Green" data-price="499" aria-label="Add Garden Green to cart">+</button></div></div>
+
+          <img src="./garden-green.webp" alt="Garden green plant">
+
+          <div class="product-info">
+
+            <p class="tag">OUTDOOR · FRESH</p>
+
+            <h3>Garden Green</h3>
+
+            <p class="product-desc">
+              A refreshing green addition to your garden.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>₹499</strong>
+
+              <button class="add-button"
+                data-name="Garden Green"
+                data-price="499"
+                aria-label="Add Garden Green to cart">
+                +
+              </button>
+
+            </div>
+
+          </div>
         </article>
+
+        <!-- 8. MINI ECHEVERIA -->
         <article class="product-card" data-category="succulent">
-         <img src="./mini-echeveria.webp" alt="Mini Echeveria">
-          <div class="product-info"><p class="tag">SUCCULENT · MINI</p><h3>Mini Echeveria</h3><p class="product-desc">A lovely little plant for shelves and desks.</p><div class="product-bottom"><strong>₹349</strong><button class="add-button" data-name="Mini Echeveria" data-price="349" aria-label="Add Mini Echeveria to cart">+</button></div></div>
+
+          <img src="./mini-echeveria.webp" alt="Mini Echeveria plant">
+
+          <div class="product-info">
+
+            <p class="tag">SUCCULENT · MINI</p>
+
+            <h3>Mini Echeveria</h3>
+
+            <p class="product-desc">
+              A lovely little plant for shelves and desks.
+            </p>
+
+            <div class="product-bottom">
+
+              <strong>₹349</strong>
+
+              <button class="add-button"
+                data-name="Mini Echeveria"
+                data-price="349"
+                aria-label="Add Mini Echeveria to cart">
+                +
+              </button>
+
+            </div>
+
+          </div>
         </article>
+
       </div>
-      <p class="empty-message" id="emptyMessage" hidden>No plants found in this category.</p>
+
+      <p class="empty-message" id="emptyMessage" hidden>
+        No plants found in this category.
+      </p>
+
     </section>
 
+    <!-- ABOUT SECTION -->
     <section class="about-section" id="about">
-      <div class="about-image"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1200&q=85" alt="A room filled with houseplants"></div>
-      <div class="about-copy"><p class="eyebrow">OUR STORY</p><h2>Not Just Plants. A Better Way to Live.</h2>
-        <p>At PLANT PARADISE, we believe plants make every space more peaceful and beautiful. A little green can bring a big change to your everyday life.</p>
-        <p>Our collection brings together beautiful indoor and outdoor plants for homes, offices and gardens. We want everyone to enjoy the beauty of nature.</p>
-        <a class="primary-button" href="#plants">Discover Our Plants <span>→</span></a>
+
+      <div class="about-image">
+
+        <img
+          src="./garden-green.webp"
+          alt="Green plants in a garden"
+        >
+
       </div>
+
+      <div class="about-copy">
+
+        <p class="eyebrow">OUR STORY</p>
+
+        <h2>Not Just Plants. A Better Way to Live.</h2>
+
+        <p>
+          At PLANT PARADISE, we believe plants make
+          every space more peaceful and beautiful.
+          A little green can bring a big change
+          to your everyday life.
+        </p>
+
+        <p>
+          Our collection brings together beautiful
+          indoor and outdoor plants for homes,
+          offices and gardens.
+        </p>
+
+        <a class="primary-button" href="#plants">
+          Discover Our Plants <span>→</span>
+        </a>
+
+      </div>
+
     </section>
 
+    <!-- PLANT CARE -->
     <section class="care-section section-wrap" id="care">
-      <div class="section-heading"><p class="eyebrow">GROW WITH LOVE</p><h2>Simple Plant Care Tips</h2><p>Keep your plants healthy with these simple habits.</p></div>
-      <div class="care-grid">
-        <article><span>💧</span><h3>Water Regularly</h3><p>Water your plants according to their individual needs. Avoid overwatering.</p></article>
-        <article><span>☀️</span><h3>Give Enough Light</h3><p>Place your plants where they receive the right amount of sunlight.</p></article>
-        <article><span>🌱</span><h3>Healthy Soil</h3><p>Use suitable soil and pots with drainage holes for healthy growth.</p></article>
+
+      <div class="section-heading">
+
+        <p class="eyebrow">GROW WITH LOVE</p>
+
+        <h2>Simple Plant Care Tips</h2>
+
+        <p>
+          Keep your plants healthy with these simple habits.
+        </p>
+
       </div>
+
+      <div class="care-grid">
+
+        <article>
+          <span>💧</span>
+          <h3>Water Regularly</h3>
+          <p>
+            Water your plants according to their
+            individual needs. Avoid overwatering.
+          </p>
+        </article>
+
+        <article>
+          <span>☀️</span>
+          <h3>Give Enough Light</h3>
+          <p>
+            Place your plants where they receive
+            the right amount of sunlight.
+          </p>
+        </article>
+
+        <article>
+          <span>🌱</span>
+          <h3>Healthy Soil</h3>
+          <p>
+            Use suitable soil and pots with
+            drainage holes for healthy growth.
+          </p>
+        </article>
+
+      </div>
+
     </section>
 
-    <section class="newsletter" id="contact"><h2>Let's Grow Together.</h2><p>Get plant care tips and updates from PLANT PARADISE.</p>
-      <form id="subscribeForm"><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Enter your email address" required><button type="submit">Subscribe ↗</button></form>
-      <p class="subscribe-message" id="subscribeMessage" aria-live="polite"></p>
+    <!-- NEWSLETTER -->
+    <section class="newsletter" id="contact">
+
+      <h2>Let's Grow Together.</h2>
+
+      <p>
+        Get plant care tips and updates from PLANT PARADISE.
+      </p>
+
+      <form id="subscribeForm">
+
+        <label class="sr-only" for="email">
+          Email address
+        </label>
+
+        <input
+          id="email"
+          type="email"
+          placeholder="Enter your email address"
+          required
+        >
+
+        <button type="submit">
+          Subscribe ↗
+        </button>
+
+      </form>
+
+      <p class="subscribe-message"
+        id="subscribeMessage"
+        aria-live="polite">
+      </p>
+
     </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer class="footer">
-    <div><a class="brand footer-brand" href="#home">PLANT PARADISE<span>.</span></a><p>Bringing nature closer to your everyday life.</p><p>Grow slowly. Live beautifully. Stay rooted.</p></div>
-    <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#plants">Our Plants</a><a href="#about">About Us</a><a href="#care">Plant Care</a></div>
-    <div><h3>Contact</h3><p>Email: hello@greenify.com</p><p>Location: Tamil Nadu, India</p><p>Instagram: @greenify</p></div>
-    <div class="copyright">© 2026 PLANT PARADISE. All Rights Reserved. | Made with 🍀</div>
+
+    <div>
+
+      <a class="brand footer-brand" href="#home">
+        PLANT PARADISE<span>.</span>
+      </a>
+
+      <p>Bringing nature closer to your everyday life.</p>
+
+      <p>Grow slowly. Live beautifully. Stay rooted.</p>
+
+    </div>
+
+    <div>
+
+      <h3>Quick Links</h3>
+
+      <a href="#home">Home</a>
+      <a href="#plants">Our Plants</a>
+      <a href="#about">About Us</a>
+      <a href="#care">Plant Care</a>
+
+    </div>
+
+    <div>
+
+      <h3>Contact</h3>
+
+      <p>Email: hello@greenify.com</p>
+      <p>Location: Tamil Nadu, India</p>
+      <p>Instagram: @greenify</p>
+
+    </div>
+
+    <div class="copyright">
+
+      © 2026 PLANT PARADISE.
+      All Rights Reserved. | Made with 🍀
+
+    </div>
+
   </footer>
 
+  <!-- SHOPPING CART -->
   <div class="cart-overlay" id="cartOverlay" hidden>
+
     <aside class="cart-panel" aria-label="Shopping cart">
-      <div class="cart-heading"><h2>Your Cart</h2><button id="closeCart" aria-label="Close cart">×</button></div>
-      <div id="cartItems" class="cart-items"><p class="cart-empty">Your cart is empty. Add a plant you love!</p></div>
-      <div class="cart-total"><span>Total</span><strong id="cartTotal">₹0</strong></div>
-      <button class="checkout-button" id="checkoutButton">Continue to Checkout</button>
-      <p class="checkout-note" id="checkoutNote">Demo store — checkout is not connected to a payment gateway.</p>
+
+      <div class="cart-heading">
+
+        <h2>Your Cart</h2>
+
+        <button id="closeCart" aria-label="Close cart">
+          ×
+        </button>
+
+      </div>
+
+      <div id="cartItems" class="cart-items">
+
+        <p class="cart-empty">
+          Your cart is empty. Add a plant you love!
+        </p>
+
+      </div>
+
+      <div class="cart-total">
+
+        <span>Total</span>
+        <strong id="cartTotal">₹0</strong>
+
+      </div>
+
+      <button class="checkout-button" id="checkoutButton">
+        Continue to Checkout
+      </button>
+
+      <p class="checkout-note" id="checkoutNote">
+        Demo store — checkout is not connected to a payment gateway.
+      </p>
+
     </aside>
+
   </div>
-  <script src="script.js"></script>
+
+  <!-- JAVASCRIPT -->
+  <script src="./script.js"></script>
+
 </body>
 </html>
